@@ -1,42 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
-
-<!-- DAX2 implementation by the original Eureka team -->
-<!-- IEQ target tuned by Aria (@lecogs) #Eureka-next (t.me/shadedevelopment) -->
-<!-- Tested on A20 with pseudo-stereo speakers and high-gain volume mod installed -->
-
 <device_data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <format_version major="3" minor="6" maintenance="0" />
   <tool_version major="3" minor="6" maintenance="0" />
   <preset id="ieq_balanced" type="ieq">
     <data>
       <ieq-bands>
-        <band_ieq frequency="47" target="50" />
-		<band_ieq frequency="141" target="10" />
-		<band_ieq frequency="234" target="13" />
-		<band_ieq frequency="328" target="-13" />
-		<band_ieq frequency="469" target="-4" />
-		<band_ieq frequency="656" target="-55" />
-		<band_ieq frequency="844" target="-26" />
-		<band_ieq frequency="1031" target="-17" />
-		<band_ieq frequency="1313" target="9" />
-		<band_ieq frequency="1688" target="-9" />
-		<band_ieq frequency="2250" target="9" />
-		<band_ieq frequency="3000" target="-98" />
-		<band_ieq frequency="3750" target="9" />
-		<band_ieq frequency="4688" target="51" />
-		<band_ieq frequency="5813" target="26" />
-		<band_ieq frequency="7125" target="-9" />
-		<band_ieq frequency="9000" target="21" />
-		<band_ieq frequency="11250" target="17" />
-		<band_ieq frequency="13875" target="13" />
-		<band_ieq frequency="19688" target="-17" />
+        <band_ieq frequency="47" target="157" />
+        <band_ieq frequency="141" target="167" />
+        <band_ieq frequency="234" target="218" />
+        <band_ieq frequency="328" target="218" />
+        <band_ieq frequency="469" target="203" />
+        <band_ieq frequency="656" target="188" />
+        <band_ieq frequency="844" target="192" />
+        <band_ieq frequency="1031" target="192" />
+        <band_ieq frequency="1313" target="205" />
+        <band_ieq frequency="1688" target="213" />
+        <band_ieq frequency="2250" target="218" />
+        <band_ieq frequency="3000" target="209" />
+        <band_ieq frequency="3750" target="193" />
+        <band_ieq frequency="4688" target="159" />
+        <band_ieq frequency="5813" target="134" />
+        <band_ieq frequency="7125" target="97" />
+        <band_ieq frequency="9000" target="71" />
+        <band_ieq frequency="11250" target="22" />
+        <band_ieq frequency="13875" target="-90" />
+        <band_ieq frequency="19688" target="-283" />
       </ieq-bands>
     </data>
   </preset>
   <profile id="0" name="Dynamic">
     <data>
       <ieq-enable value="true" />
-      <ieq-amount value="6" />
+      <ieq-amount value="3" />
       <mi-dialog-enhancer-steering-enable value="true" />
       <mi-dv-leveler-steering-enable value="true" />
       <mi-ieq-steering-enable value="true" />
@@ -210,7 +205,7 @@
   <profile id="1" name="Movie">
     <data>
       <ieq-enable value="false" />
-      <ieq-amount value="12" />
+      <ieq-amount value="6" />
       <mi-dialog-enhancer-steering-enable value="true" />
       <mi-dv-leveler-steering-enable value="false" />
       <mi-ieq-steering-enable value="false" />
@@ -384,7 +379,7 @@
   <profile id="2" name="Music">
     <data>
       <ieq-enable value="true" />
-      <ieq-amount value="6" />
+      <ieq-amount value="3" />
       <mi-dialog-enhancer-steering-enable value="false" />
       <mi-dv-leveler-steering-enable value="false" />
       <mi-ieq-steering-enable value="true" />
@@ -558,7 +553,7 @@
   <profile id="3" name="Voice">
     <data>
       <ieq-enable value="false" />
-      <ieq-amount value="12" />
+      <ieq-amount value="6" />
       <mi-dialog-enhancer-steering-enable value="false" />
       <mi-dv-leveler-steering-enable value="true" />
       <mi-ieq-steering-enable value="false" />
@@ -732,7 +727,7 @@
   <profile id="4" name="Game">
     <data>
       <ieq-enable value="false" />
-      <ieq-amount value="12" />
+      <ieq-amount value="6" />
       <mi-dialog-enhancer-steering-enable value="false" />
       <mi-dv-leveler-steering-enable value="false" />
       <mi-ieq-steering-enable value="false" />
@@ -903,12 +898,10 @@
     </data>
     <include preset="ieq_balanced" />
   </profile>
-  
-  <!-- No Profile, but with IEQ value now enabled -->
   <profile id="5" name="Off">
     <data>
-      <ieq-enable value="true" />
-      <ieq-amount value="6" />
+      <ieq-enable value="false" />
+      <ieq-amount value="0" />
       <mi-dialog-enhancer-steering-enable value="false" />
       <mi-dv-leveler-steering-enable value="false" />
       <mi-ieq-steering-enable value="false" />
@@ -1082,7 +1075,7 @@
   <profile id="6" name="Game1">
     <data>
       <ieq-enable value="false" />
-      <ieq-amount value="12" />
+      <ieq-amount value="6" />
       <mi-dialog-enhancer-steering-enable value="false" />
       <mi-dv-leveler-steering-enable value="false" />
       <mi-ieq-steering-enable value="false" />
@@ -1256,7 +1249,7 @@
   <profile id="7" name="Game2">
     <data>
       <ieq-enable value="false" />
-      <ieq-amount value="12" />
+      <ieq-amount value="6" />
       <mi-dialog-enhancer-steering-enable value="false" />
       <mi-dv-leveler-steering-enable value="false" />
       <mi-ieq-steering-enable value="false" />
@@ -1430,7 +1423,7 @@
   <profile id="8" name="SpacialAudio">
     <data>
       <ieq-enable value="false" />
-      <ieq-amount value="12" />
+      <ieq-amount value="6" />
       <mi-dialog-enhancer-steering-enable value="true" />
       <mi-dv-leveler-steering-enable value="false" />
       <mi-ieq-steering-enable value="false" />
